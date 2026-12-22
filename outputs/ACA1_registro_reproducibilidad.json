@@ -1,0 +1,117 @@
+{
+  "fecha": "2026-12-20T14:20:24.343752+00:00",
+  "python": "3.13.16",
+  "semilla": 42,
+  "versiones": {
+    "pandas": "3.0.3",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "joblib": "1.6.0",
+    "matplotlib": "3.11.2"
+  },
+  "archivos_entrada_sha256": {
+    "XAUUSD_M5_raw.csv": "980e916332d6a600efe5b86b1d45e35f107e17116577007966667673b777b8ee",
+    "XAUUSD_M5_comportamiento_post_barrido_v1.csv": "814b65d6c93e9408dabe00996076f8d1b36ef86f85547629ae9a07f94300295a",
+    "XAUUSD_M5_contexto_post_barrido_v2.csv": "a5f0e92a7166495c207b2982064f45856a70bfcd0217168aa1912fbf317eaf94",
+    "XAUUSD_M5_structure_v3.csv": "910284fc9b8b501496dfb2b64406c9de188fd1196184e918a3663efd51f72b65"
+  },
+  "decisiones": {
+    "observacion": "un barrido de liquidez; se excluyen los eventos ambiguos",
+    "etiqueta_principal": "12 velas, SL1.0_TP2.0 (TP antes que SL, precios Ask/Bid)",
+    "misma_vela_tp_sl": "cuenta el SL",
+    "sin_tp_ni_sl": "etiqueta 0",
+    "particion": "cronológica 70/15/15 con hueco de 48 velas",
+    "spread": "no se usa como variable; solo para el costo (secuencias diarias repetidas en el histórico)",
+    "costos_extra": {
+      "BAJO": {
+        "commission": 0.0,
+        "slippage": 0.0
+      },
+      "MEDIO": {
+        "commission": 0.05,
+        "slippage": 0.05
+      },
+      "ALTO": {
+        "commission": 0.1,
+        "slippage": 0.15
+      }
+    },
+    "configuraciones_probadas": 18,
+    "criterios_exito": {
+      "C1 — Capacidad de ordenar eventos": "El límite inferior del IC 95 % del AUC en test es mayor que 0,5.",
+      "C2 — Mejora frente a operar todos": "El límite inferior del IC 95 % de (R neto de los seleccionados − R neto de operar todos) es mayor que 0.",
+      "C3 — Rentabilidad neta": "El límite inferior del IC 95 % del R neto medio de los seleccionados (costos MEDIO) es mayor que 0."
+    }
+  },
+  "resultados_test": [
+    {
+      "modelo": "Operar todos los barridos",
+      "AUC": 0.5,
+      "AP": 0.2546399406087602,
+      "seleccionadas": 1347,
+      "precision_sel": 0.2546399406087602,
+      "R_neto_BAJO": -0.062139766609209404,
+      "R_neto_MEDIO": -0.08666929519074112,
+      "R_neto_ALTO": -0.12346358806303875,
+      "Brier": NaN,
+      "LogLoss": NaN
+    },
+    {
+      "modelo": "Regresión logística",
+      "AUC": 0.5726162405770504,
+      "AP": 0.29290865123302423,
+      "seleccionadas": 116,
+      "precision_sel": 0.28448275862068967,
+      "R_neto_BAJO": -0.09599632152427617,
+      "R_neto_MEDIO": -0.1204172324178483,
+      "R_neto_ALTO": -0.15704859875820656,
+      "Brier": 0.18791957674379012,
+      "LogLoss": 0.5620763768591597
+    },
+    {
+      "modelo": "LightGBM",
+      "AUC": 0.540801807347868,
+      "AP": 0.2757010081048086,
+      "seleccionadas": 317,
+      "precision_sel": 0.2744479495268139,
+      "R_neto_BAJO": -0.09584327898138931,
+      "R_neto_MEDIO": -0.11897668253833239,
+      "R_neto_ALTO": -0.15367678787374703,
+      "Brier": 0.1887920478352456,
+      "LogLoss": 0.5646235053715397
+    },
+    {
+      "modelo": "MLP",
+      "AUC": 0.5908581417769156,
+      "AP": 0.30864093020124383,
+      "seleccionadas": 691,
+      "precision_sel": 0.3053545586107091,
+      "R_neto_BAJO": 0.060990724470999846,
+      "R_neto_MEDIO": 0.03600793032856234,
+      "R_neto_ALTO": -0.001466260885093909,
+      "Brier": 0.18675221712687978,
+      "LogLoss": 0.5588996965374389
+    }
+  ],
+  "veredicto": [
+    {
+      "modelo": "Regresión logística",
+      "C1 ordena mejor que el azar": true,
+      "C2 mejora a operar todos": false,
+      "C3 rentable neto": false
+    },
+    {
+      "modelo": "LightGBM",
+      "C1 ordena mejor que el azar": true,
+      "C2 mejora a operar todos": false,
+      "C3 rentable neto": false
+    },
+    {
+      "modelo": "MLP",
+      "C1 ordena mejor que el azar": true,
+      "C2 mejora a operar todos": true,
+      "C3 rentable neto": false
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "numericas": [
+    {
+      "nombre": "rango_atr",
+      "descripcion": "Rango (máximo − mínimo) de la vela del barrido, en múltiplos de ATR.",
+      "min": 0.27243972047399045,
+      "p01": 0.42977139049078833,
+      "mediana": 1.030025855883402,
+      "p99": 2.8797298037065744,
+      "max": 9.335220802470642,
+      "binaria": false
+    },
+    {
+      "nombre": "cuerpo_atr",
+      "descripcion": "Cuerpo de la vela (cierre − apertura) en ATR; negativo = vela bajista.",
+      "min": -2.49162693589784,
+      "p01": -1.479934274661816,
+      "mediana": -0.007073236960150371,
+      "p99": 1.4897368446476658,
+      "max": 3.339546687446322,
+      "binaria": false
+    },
+    {
+      "nombre": "mecha_sup_atr",
+      "descripcion": "Mecha superior en ATR.",
+      "min": 0.0,
+      "p01": 0.0,
+      "mediana": 0.24879044842289993,
+      "p99": 1.2048988533698852,
+      "max": 3.151639036776533,
+      "binaria": false
+    },
+    {
+      "nombre": "mecha_inf_atr",
+      "descripcion": "Mecha inferior en ATR.",
+      "min": 0.0,
+      "p01": 0.0,
+      "mediana": 0.2859933034529049,
+      "p99": 1.4799419130898808,
+      "max": 6.9698979753494354,
+      "binaria": false
+    },
+    {
+      "nombre": "cierre_en_rango",
+      "descripcion": "Posición del cierre dentro del rango de la vela (0 = mínimo, 1 = máximo).",
+      "min": 0.0,
+      "p01": 0.0033716440693739493,
+      "mediana": 0.5141843971631092,
+      "p99": 0.9962272678819175,
+      "max": 1.0,
+      "binaria": false
+    },
+    {
+      "nombre": "ret_3",
+      "descripcion": "Retorno logarítmico de las últimas 3 velas (%).",
+      "min": -1.1361851791482365,
+      "p01": -0.34227974734003774,
+      "mediana": -0.0014120575595183821,
+      "p99": 0.28886337282407226,
+      "max": 2.0794936978200744,
+      "binaria": false
+    },
+    {
+      "nombre": "ret_6",
+      "descripcion": "Retorno de las últimas 6 velas (%).",
+      "min": -1.4356199727980434,
+      "p01": -0.39417424605799145,
+      "mediana": -0.0014802424637343486,
+      "p99": 0.36441390009277985,
+      "max": 2.8541149882793047,
+      "binaria": false
+    },
+    {
+      "nombre": "ret_12",
+      "descripcion": "Retorno de las últimas 12 velas (%).",
+      "min": -2.3373403760937554,
+      "p01": -0.5582218183231953,
+      "mediana": 0.0006902891276294557,
+      "p99": 0.5447839730094227,
+      "max": 4.442409478432937,
+      "binaria": false
+    },
+    {
+      "nombre": "dist_ema_9_atr",
+      "descripcion": "Distancia del cierre a la EMA 9, en ATR.",
+      "min": -2.013573377955219,
+      "p01": -1.3892009590897143,
+      "mediana": -0.01139711260984706,
+      "p99": 1.3828457377179144,
+      "max": 2.913072111716702,
+      "binaria": false
+    },
+    {
+      "nombre": "pendiente_ema_21_atr",
+      "descripcion": "Pendiente de la EMA 21 (5 velas), en ATR.",
+      "min": -2.1537899459321745,
+      "p01": -0.9715365811625394,
+      "mediana": 0.03981203967146328,
+      "p99": 1.1402627332592206,
+      "max": 2.186106694330287,
+      "binaria": false
+    },
+    {
+      "nombre": "dist_ema_50_atr",
+      "descripcion": "Distancia a la EMA 50, en ATR.",
+      "min": -7.059618231889172,
+      "p01": -3.742879124983185,
+      "mediana": 0.21329804936646649,
+      "p99": 4.297478681000091,
+      "max": 7.327752817072212,
+      "binaria": false
+    },
+    {
+      "nombre": "dist_ema_200_atr",
+      "descripcion": "Distancia a la EMA 200, en ATR.",
+      "min": -16.732678354504916,
+      "p01": -8.716336745925826,
+      "mediana": 0.9889364262724561,
+      "p99": 11.221025884769489,
+      "max": 17.217538446492032,
+      "binaria": false
+    },
+    {
+      "nombre": "rsi_14",
+      "descripcion": "RSI de 14 periodos (0–100).",
+      "min": 18.96794218843128,
+      "p01": 29.862274668901385,
+      "mediana": 50.7236806130615,
+      "p99": 71.7582379762857,
+      "max": 88.64892859458556,
+      "binaria": false
+    },
+    {
+      "nombre": "macd_hist_atr",
+      "descripcion": "Histograma MACD en ATR.",
+      "min": -0.5711249269371353,
+      "p01": -0.3798461341998743,
+      "mediana": -0.017948513583208665,
+      "p99": 0.37544601391291316,
+      "max": 0.670644497543773,
+      "binaria": false
+    },
+    {
+      "nombre": "bb_posicion",
+      "descripcion": "Posición del cierre en las bandas de Bollinger (−1 a 1 ≈ dentro de las bandas).",
+      "min": -1.8363671038648888,
+      "p01": -1.1026025565569633,
+      "mediana": 0.027350491696082058,
+      "p99": 1.028731809246194,
+      "max": 1.7499114990279983,
+      "binaria": false
+    },
+    {
+      "nombre": "bb_ancho_pct",
+      "descripcion": "Ancho de las bandas de Bollinger (% del precio).",
+      "min": 0.03542709238784759,
+      "p01": 0.07246154241844399,
+      "mediana": 0.28412815166085614,
+      "p99": 1.694668773216285,
+      "max": 5.802574900602523,
+      "binaria": false
+    },
+    {
+      "nombre": "atr_relativo",
+      "descripcion": "ATR actual frente a su mediana de las últimas 288 velas (volatilidad relativa).",
+      "min": 0.3810202744762385,
+      "p01": 0.49985093379010814,
+      "mediana": 0.9782329278776183,
+      "p99": 2.1875417407972355,
+      "max": 4.13442177585122,
+      "binaria": false
+    },
+    {
+      "nombre": "volumen_relativo",
+      "descripcion": "Volumen de ticks frente a la mediana de las últimas 48 velas.",
+      "min": 0.17932296431838976,
+      "p01": 0.4118787292372198,
+      "mediana": 1.025768911055694,
+      "p99": 3.2082778025335776,
+      "max": 6.183235867446394,
+      "binaria": false
+    },
+    {
+      "nombre": "barras_desde_hueco",
+      "descripcion": "Velas transcurridas desde la última interrupción de datos.",
+      "min": 1.0,
+      "p01": 2.0,
+      "mediana": 135.0,
+      "p99": 261.0,
+      "max": 263.0,
+      "binaria": false
+    },
+    {
+      "nombre": "hora_sin",
+      "descripcion": "Hora del día (componente seno).",
+      "min": -1.0,
+      "p01": -0.9997620270799091,
+      "mediana": -0.06540312923014287,
+      "p99": 0.9997620270799091,
+      "max": 1.0,
+      "binaria": false
+    },
+    {
+      "nombre": "hora_cos",
+      "descripcion": "Hora del día (componente coseno).",
+      "min": -1.0,
+      "p01": -0.9997620270799091,
+      "mediana": -0.23768589232617318,
+      "p99": 0.9600498543859286,
+      "max": 0.9600498543859287,
+      "binaria": false
+    },
+    {
+      "nombre": "dia_semana",
+      "descripcion": "Día de la semana (0 = lunes).",
+      "min": 0.0,
+      "p01": 0.0,
+      "mediana": 2.0,
+      "p99": 4.0,
+      "max": 4.0,
+      "binaria": false
+    },
+    {
+      "nombre": "distance_to_previous_high_atr",
+      "descripcion": "Distancia al último máximo estructural activo, en ATR.",
+      "min": -8.128856160433703,
+      "p01": 0.00531257392176743,
+      "mediana": 0.9645521512207056,
+      "p99": 5.503160191284116,
+      "max": 11.05881588217671,
+      "binaria": false
+    },
+    {
+      "nombre": "distance_to_previous_low_atr",
+      "descripcion": "Distancia al último mínimo estructural activo, en ATR.",
+      "min": -3.1195206974688814,
+      "p01": 0.010312606075076558,
+      "mediana": 1.0176386113277034,
+      "p99": 6.434738274042926,
+      "max": 13.728574694309716,
+      "binaria": false
+    },
+    {
+      "nombre": "liquidity_distance_v1_atr",
+      "descripcion": "Penetración del barrido más allá del nivel de liquidez, en ATR.",
+      "min": 0.0007741647895843749,
+      "p01": 0.004956319983970735,
+      "mediana": 0.17119760433964631,
+      "p99": 1.1325100612054328,
+      "max": 5.413027282032843,
+      "binaria": false
+    },
+    {
+      "nombre": "high_level_broken_v3",
+      "descripcion": "El último máximo estructural ya fue roto (1/0).",
+      "min": 0.0,
+      "p01": 0.0,
+      "mediana": 0.0,
+      "p99": 1.0,
+      "max": 1.0,
+      "binaria": true
+    },
+    {
+      "nombre": "low_level_broken_v3",
+      "descripcion": "El último mínimo estructural ya fue roto (1/0).",
+      "min": 0.0,
+      "p01": 0.0,
+      "mediana": 0.0,
+      "p99": 1.0,
+      "max": 1.0,
+      "binaria": true
+    },
+    {
+      "nombre": "pre_event_context_valid",
+      "descripcion": "La vela previa es contigua y válida (1/0).",
+      "min": 0.0,
+      "p01": 1.0,
+      "mediana": 1.0,
+      "p99": 1.0,
+      "max": 1.0,
+      "binaria": true
+    }
+  ],
+  "categoricas": [
+    {
+      "nombre": "market_bias_pre_event",
+      "descripcion": "Sesgo estructural antes del barrido.",
+      "valores": [
+        "BEARISH",
+        "BULLISH",
+        "NEUTRAL"
+      ],
+      "mas_frecuente": "NEUTRAL"
+    },
+    {
+      "nombre": "same_bar_break_event",
+      "descripcion": "Ruptura de estructura en la misma vela.",
+      "valores": [
+        "BOS_BEARISH",
+        "BOS_BULLISH",
+        "BREAK_DOWN_UNCLASSIFIED",
+        "BREAK_UP_UNCLASSIFIED",
+        "CHOCH_BEARISH",
+        "CHOCH_BULLISH",
+        "NO_BREAK_EVENT"
+      ],
+      "mas_frecuente": "NO_BREAK_EVENT"
+    },
+    {
+      "nombre": "market_bias_v3",
+      "descripcion": "Sesgo estructural al cierre de la vela del barrido.",
+      "valores": [
+        "BEARISH",
+        "BULLISH",
+        "NEUTRAL"
+      ],
+      "mas_frecuente": "NEUTRAL"
+    },
+    {
+      "nombre": "liquidity_bias_v1",
+      "descripcion": "Sesgo de liquidez.",
+      "valores": [
+        "BEARISH",
+        "BULLISH",
+        "NEUTRAL"
+      ],
+      "mas_frecuente": "NEUTRAL"
+    },
+    {
+      "nombre": "direccion_barrido",
+      "descripcion": "Dirección propuesta por el barrido (LONG tras barrer mínimos, SHORT tras barrer máximos).",
+      "valores": [
+        "LONG",
+        "SHORT"
+      ],
+      "mas_frecuente": "LONG"
+    }
+  ],
+  "umbrales": {
+    "Regresión logística": 0.30495423107145575,
+    "LightGBM": 0.2730365608994852,
+    "MLP": 0.2436552432182114
+  },
+  "advertencia": "Herramienta académica para priorizar señales. No garantiza rentabilidad: en test ningún modelo demostró rentabilidad neta con IC 95 %."
+}

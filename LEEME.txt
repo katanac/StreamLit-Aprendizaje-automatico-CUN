@@ -1,0 +1,27 @@
+QUANTIX - Entrega para Streamlit (ACA 1)
+
+1. Crear entorno e instalar (usar Python 3.13 o el indicado en outputs/ACA1_registro_reproducibilidad.json):
+     python -m venv .venv
+     .venv\Scripts\activate        (Windows)   |   source .venv/bin/activate   (Mac/Linux)
+     pip install -r requirements.txt
+2. Verificar:   python verificar_entorno.py      -> debe decir TODO CORRECTO
+3. Probar la app de ejemplo:   streamlit run app_ejemplo.py
+
+Uso en codigo:
+     import joblib
+     from quantix_modelos import predecir_eventos   # quantix_modelos.py junto a app.py
+     bundle = joblib.load("models/quantix_bundle.joblib")
+     resultado = predecir_eventos(bundle, X)        # columnas: bundle["features_num"] + bundle["features_cat"]
+
+Notas:
+- Los controles de la interfaz se arman con models/ACA1_app_spec.json (rangos, categorias, descripciones).
+- Mostrar los TRES modelos, sus metricas de test (bundle["metricas_test"]) y bundle["advertencia"].
+- No reentrenar. No hay datos crudos en esta carpeta a proposito.
+- El modelo es una herramienta academica para priorizar senales; no demostro rentabilidad neta.
+
+Dataset limpio (para mostrar en la app / EDA, NO para reentrenar):
+  data/ACA1_dataset_modelado.csv  -> 8.985 filas (un barrido de liquidez por fila), 82 columnas.
+  Columna "split": train 6.289 | valid 1.347 | test 1.347 | descartado 2 (hueco de 48 velas entre tramos).
+  Variables del modelo: bundle["features_num"] + bundle["features_cat"]. Etiqueta principal: y_SL1.0_TP2.0_12.
+  Columnas y_*, pnlR_* y salida_* son etiquetas/resultados (usan el futuro): no son entradas del modelo.
+  Los vacios que hay en y_*/pnlR_* son ventanas no validas (cruzan huecos de datos); las variables de entrada no tienen nulos.
